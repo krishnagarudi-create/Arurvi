@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">VoltCare</string>
+    <string name="brand_tagline">Licensed Electrical Care</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_book">Book</string>
+    <string name="nav_quotes">Quotes</string>
+    <string name="nav_track">Track</string>
+    <string name="default_whatsapp_number">7760633707</string>
+    <string name="default_country_code">91</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="action_call">Call</string>
+    <string name="action_book_now">Book Service</string>
+    <string name="action_request_quote">Get Quote</string>
+    <string name="action_track_live">Track Live</string>
+    <string name="local_storage_notice">Saved on this device. Send updates directly on WhatsApp.</string>
+    <string name="content_desc_hero_banner">Licensed electrician inspecting a smart electrical breaker panel</string>
+    <string name="content_desc_quote_banner">Electrical estimation tools, wiring blueprint, circuit breaker, and multimeter</string>
+    <string name="content_desc_empty_tracker">No service jobs yet illustration</string>
+    <string name="content_desc_settings">Business and owner settings</string>
+    <string name="content_desc_back">Navigate back</string>
+    <string name="content_desc_whatsapp_chat">Message on WhatsApp</string>
+</resources>

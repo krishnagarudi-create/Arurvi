@@ -1,0 +1,6 @@
+{
+  "name": "VoltCare",
+  "description": "Electrical service app to book appointments, request quotes, track service status in real time, and connect directly on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
